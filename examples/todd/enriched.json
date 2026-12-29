@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:22:45Z",
+  "generated_at": "2026-12-29T00:04:54Z",
   "songs": [
     {
       "song": "Regret",
@@ -20,7 +20,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:20:57Z"
+      "fetched_at": "2026-12-29T00:03:26Z"
     },
     {
       "song": "Smells Like Teen Spirit",
@@ -41,7 +41,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:00Z"
+      "fetched_at": "2026-12-29T00:03:28Z"
     },
     {
       "song": "Home Sweet Home",
@@ -62,7 +62,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:01Z"
+      "fetched_at": "2026-12-29T00:03:30Z"
     },
     {
       "song": "Dreams",
@@ -83,7 +83,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:03Z"
+      "fetched_at": "2026-12-29T00:03:31Z"
     },
     {
       "song": "Summer",
@@ -105,7 +105,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:05Z"
+      "fetched_at": "2026-12-29T00:03:33Z"
     },
     {
       "song": "Heartspark Dollarsign",
@@ -127,7 +127,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:07Z"
+      "fetched_at": "2026-12-29T00:03:35Z"
     },
     {
       "song": "I'll Be",
@@ -149,7 +149,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:09Z"
+      "fetched_at": "2026-12-29T00:03:37Z"
     },
     {
       "song": "Hey Ya",
@@ -170,7 +170,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:21:12Z"
+      "fetched_at": "2026-12-29T00:03:39Z"
     },
     {
       "song": "Nightswimming",
@@ -191,7 +191,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:14Z"
+      "fetched_at": "2026-12-29T00:03:41Z"
     },
     {
       "song": "Joey",
@@ -212,7 +212,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:16Z"
+      "fetched_at": "2026-12-29T00:03:42Z"
     },
     {
       "song": "The Freshmen",
@@ -234,7 +234,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:21:17Z"
+      "fetched_at": "2026-12-29T00:03:44Z"
     },
     {
       "song": "Teenage Love",
@@ -255,7 +255,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:19Z"
+      "fetched_at": "2026-12-29T00:03:46Z"
     },
     {
       "song": "Deep Cover",
@@ -270,7 +270,7 @@
       "tier": "",
       "match_confidence": "unmatched",
       "match_reason": "unmatched: no Spotify result accepted",
-      "fetched_at": "2026-12-28T15:21:20Z"
+      "fetched_at": "2026-12-29T00:03:46Z"
     },
     {
       "song": "Welcome to the Terrordome",
@@ -292,7 +292,7 @@
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
       "year_conflict": true,
-      "fetched_at": "2026-12-28T15:21:22Z"
+      "fetched_at": "2026-12-29T00:03:48Z"
     },
     {
       "song": "Papercut",
@@ -314,7 +314,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:24Z"
+      "fetched_at": "2026-12-29T00:03:50Z"
     },
     {
       "song": "Love Song",
@@ -335,7 +335,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:21:27Z"
+      "fetched_at": "2026-12-29T00:03:52Z"
     },
     {
       "song": "Here Comes a Regular",
@@ -356,7 +356,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:29Z"
+      "fetched_at": "2026-12-29T00:03:54Z"
     },
     {
       "song": "More than Words",
@@ -377,7 +377,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:30Z"
+      "fetched_at": "2026-12-29T00:03:56Z"
     },
     {
       "song": "Silent Running",
@@ -398,7 +398,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:32Z"
+      "fetched_at": "2026-12-29T00:03:57Z"
     },
     {
       "song": "Something's Always Wrong",
@@ -420,7 +420,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:34Z"
+      "fetched_at": "2026-12-29T00:03:59Z"
     },
     {
       "song": "Somewhere Only We Know",
@@ -441,7 +441,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:37Z"
+      "fetched_at": "2026-12-29T00:04:01Z"
     },
     {
       "song": "With or Without You",
@@ -462,7 +462,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:38Z"
+      "fetched_at": "2026-12-29T00:04:02Z"
     },
     {
       "song": "Would?",
@@ -483,7 +483,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:47Z"
+      "fetched_at": "2026-12-29T00:04:04Z"
     },
     {
       "song": "Tiny Dancer",
@@ -505,7 +505,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:49Z"
+      "fetched_at": "2026-12-29T00:04:06Z"
     },
     {
       "song": "Brick",
@@ -528,7 +528,7 @@
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
       "year_conflict": true,
-      "fetched_at": "2026-12-28T15:21:50Z"
+      "fetched_at": "2026-12-29T00:04:08Z"
     },
     {
       "song": "Scenario",
@@ -550,7 +550,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:21:53Z"
+      "fetched_at": "2026-12-29T00:04:09Z"
     },
     {
       "song": "Mayonaise",
@@ -572,7 +572,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:21:55Z"
+      "fetched_at": "2026-12-29T00:04:11Z"
     },
     {
       "song": "There Is a Light That Never Goes Out",
@@ -593,7 +593,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:21:58Z"
+      "fetched_at": "2026-12-29T00:04:14Z"
     },
     {
       "song": "Someday I Suppose",
@@ -615,7 +615,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:22:00Z"
+      "fetched_at": "2026-12-29T00:04:15Z"
     },
     {
       "song": "So What'Cha Want",
@@ -636,7 +636,7 @@
       "tier": "",
       "match_confidence": "manual",
       "match_reason": "manual override (data/overrides.csv)",
-      "fetched_at": "2026-12-28T15:22:01Z"
+      "fetched_at": "2026-12-29T00:04:16Z"
     },
     {
       "song": "The Old Apartment",
@@ -658,7 +658,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:03Z"
+      "fetched_at": "2026-12-29T00:04:17Z"
     },
     {
       "song": "Title and Registration",
@@ -680,7 +680,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:05Z"
+      "fetched_at": "2026-12-29T00:04:19Z"
     },
     {
       "song": "Demons",
@@ -702,7 +702,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:07Z"
+      "fetched_at": "2026-12-29T00:04:21Z"
     },
     {
       "song": "Colors",
@@ -724,7 +724,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:09Z"
+      "fetched_at": "2026-12-29T00:04:23Z"
     },
     {
       "song": "I Write Sins Not Tragedies",
@@ -746,7 +746,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:11Z"
+      "fetched_at": "2026-12-29T00:04:24Z"
     },
     {
       "song": "Thnks fr th Mmrs",
@@ -768,7 +768,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:13Z"
+      "fetched_at": "2026-12-29T00:04:26Z"
     },
     {
       "song": "My Name Is Jonas",
@@ -790,7 +790,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:16Z"
+      "fetched_at": "2026-12-29T00:04:29Z"
     },
     {
       "song": "Monsters (feat. blackbear)",
@@ -811,7 +811,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:18Z"
+      "fetched_at": "2026-12-29T00:04:32Z"
     },
     {
       "song": "Enjoy the Silence",
@@ -832,7 +832,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:20Z"
+      "fetched_at": "2026-12-29T00:04:33Z"
     },
     {
       "song": "Barrel of a Gun",
@@ -854,7 +854,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:23Z"
+      "fetched_at": "2026-12-29T00:04:35Z"
     },
     {
       "song": "11 Minutes",
@@ -875,7 +875,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:22:26Z"
+      "fetched_at": "2026-12-29T00:04:37Z"
     },
     {
       "song": "Footloose",
@@ -896,7 +896,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:27Z"
+      "fetched_at": "2026-12-29T00:04:39Z"
     },
     {
       "song": "Eye of the Tiger",
@@ -917,7 +917,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:30Z"
+      "fetched_at": "2026-12-29T00:04:40Z"
     },
     {
       "song": "Crazy for You",
@@ -939,7 +939,7 @@
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
       "year_conflict": true,
-      "fetched_at": "2026-12-28T15:22:31Z"
+      "fetched_at": "2026-12-29T00:04:42Z"
     },
     {
       "song": "I Think We're Alone Now",
@@ -961,7 +961,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:34Z"
+      "fetched_at": "2026-12-29T00:04:44Z"
     },
     {
       "song": "Basket Case",
@@ -983,7 +983,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:35Z"
+      "fetched_at": "2026-12-29T00:04:45Z"
     },
     {
       "song": "Rock of Ages",
@@ -1004,7 +1004,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:38Z"
+      "fetched_at": "2026-12-29T00:04:48Z"
     },
     {
       "song": "Zombie",
@@ -1026,7 +1026,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:40Z"
+      "fetched_at": "2026-12-29T00:04:50Z"
     },
     {
       "song": "Desperately Wanting",
@@ -1048,7 +1048,7 @@
       "tier": "",
       "match_confidence": "exact",
       "match_reason": "kept: pin confirmed by this run",
-      "fetched_at": "2026-12-28T15:22:43Z"
+      "fetched_at": "2026-12-29T00:04:52Z"
     },
     {
       "song": "Running From My Shadow",
@@ -1070,7 +1070,7 @@
       "tier": "",
       "match_confidence": "fuzzy",
       "match_reason": "kept: no exact title+artist candidate in this run",
-      "fetched_at": "2026-12-28T15:22:45Z"
+      "fetched_at": "2026-12-29T00:04:54Z"
     }
   ]
 }
